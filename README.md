@@ -22,7 +22,7 @@
 - Grow as a developer and contribute to technology.
 
 ### 📫 Connect With Me
-- LinkedIn: www.linkedin.com/in/yashika-rajan-679222421
+- LinkedIn: https://www.linkedin.com/in/yashika-rajan-679222421/
 
 ---
 ✨ *Learning, building and growing one step at a time!*
