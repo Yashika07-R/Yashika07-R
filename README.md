@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there! 👋 I'm Yashika R
 
-<!--
-**Yashika07-R/Yashika07-R** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year B.Tech CSE (AI & ML) student at Karunya Institute of Technology and Sciences.
 
-Here are some ideas to get you started:
+💻 I'm an aspiring developer who enjoys learning new technologies and building projects that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+- C Programming
+- HTML, CSS & JavaScript
+- Artificial Intelligence and Machine Learning
+- Data Structures and Problem Solving
+
+### 🚀 My Projects
+- **CampusFlow** – A student productivity and academic planning web application.
+- **Telecom Billing System** – A C programming project for managing call charges and billing.
+- **IoT-Enabled Polyhouse** – An IoT prototype for smart agricultural monitoring.
+
+### 🎯 My Goals
+- Strengthen my programming fundamentals.
+- Build meaningful projects.
+- Explore AI and Machine Learning.
+- Grow as a developer and contribute to technology.
+
+### 📫 Connect With Me
+- LinkedIn: Add your LinkedIn profile URL here!
+
+---
+✨ *Learning, building and growing one step at a time!*
+
+
